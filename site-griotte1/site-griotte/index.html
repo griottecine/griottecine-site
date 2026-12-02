@@ -242,7 +242,7 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
   <div class="stat"><b data-count="100">100</b><span>personnes à la première de <em>Sans Jugement</em></span></div>
   <div class="stat"><b data-count="5">5</b><span>jours de films en ligne</span></div>
   <div class="stat"><b data-count="4">4</b><span>catégories : longs, courts, documentaires, séries</span></div>
-  <div class="stat"><b id="jours">—</b><span>jours avant l'été 2027</span></div>
+  <div class="stat"><b id="jours">—</b><span>jours avant le festival</span></div>
 </div></section>
 
 <section id="mouvement" class="light">
@@ -398,7 +398,7 @@ lb.addEventListener('click',function(e){if(e.target===lb)lb.hidden=true});docume
 </script>
 <script>
 (function(){
-var d=document.getElementById('jours');if(d){var t=new Date(2027,5,21),n=new Date();var j=Math.max(0,Math.ceil((t-n)/86400000));d.setAttribute('data-count',j);d.textContent=j;}
+var d=document.getElementById('jours');if(d){var t=new Date(2027,6,31),n=new Date();var j=Math.max(0,Math.ceil((t-n)/86400000));d.setAttribute('data-count',j);d.textContent=j;}
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var nums=[].slice.call(document.querySelectorAll('[data-count]'));
 function countUp(el){var end=+el.getAttribute('data-count'),st=null;function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
