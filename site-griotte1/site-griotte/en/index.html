@@ -7,7 +7,7 @@
 <link rel="alternate" hreflang="en" href="https://griottecine.com/en/">
 <title>Griotte Ciné Festival</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Griotte Ciné Festival, presented by the Mouvement Griotte des arts noirs francophones. First edition in August 2027, online and in Ontario.">
+<meta name="description" content="Griotte Ciné Festival, presented by the Mouvement Griotte des arts noirs francophones. First edition in summer 2027, online and in Ontario.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&display=swap">
 <style>
@@ -222,7 +222,7 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
       <p class="tag">Black francophone cinema</p>
       <p class="lead">A festival that brings Black francophone artists, and the French language they carry, to the screen and to the world.</p>
       <div class="facts">
-        <span class="fact"><b>August 2027</b> · first edition</span>
+        <span class="fact"><b>Summer 2027</b> · first edition</span>
         <span class="fact"><b>5 days</b> online</span>
         <span class="fact">An <b>evening</b> together</span>
       </div>
@@ -236,13 +236,13 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
   </div>
 </header>
 
-<div class="ticker" aria-label="Announcements"><div class="track"><span>Call for films: coming soon</span><span>Student films: free entry</span><span>Volunteer or partner with us</span><span>August 2027 · 5 days online</span><span>Black francophone cinema</span><span aria-hidden="true">Call for films: coming soon</span><span aria-hidden="true">Student films: free entry</span><span aria-hidden="true">Volunteer or partner with us</span><span aria-hidden="true">August 2027 · 5 days online</span><span aria-hidden="true">Black francophone cinema</span></div></div>
+<div class="ticker" aria-label="Announcements"><div class="track"><span>Call for films: coming soon</span><span>Student films: free entry</span><span>Volunteer or partner with us</span><span>Summer 2027 · 5 days online</span><span>Black francophone cinema</span><span aria-hidden="true">Call for films: coming soon</span><span aria-hidden="true">Student films: free entry</span><span aria-hidden="true">Volunteer or partner with us</span><span aria-hidden="true">Summer 2027 · 5 days online</span><span aria-hidden="true">Black francophone cinema</span></div></div>
 
 <section class="stats" aria-label="In numbers"><div class="wrap">
   <div class="stat"><b data-count="100">100</b><span>people at the premiere of <em>Sans Jugement</em></span></div>
   <div class="stat"><b data-count="5">5</b><span>days of films online</span></div>
   <div class="stat"><b data-count="4">4</b><span>categories: features, shorts, documentaries, series</span></div>
-  <div class="stat"><b id="jours">—</b><span>days until August 2027</span></div>
+  <div class="stat"><b id="jours">—</b><span>days until summer 2027</span></div>
 </div></section>
 
 <section id="mouvement" class="light">
@@ -281,7 +281,7 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
       <h2>Five days of films, and one evening together</h2>
     </div>
     <div class="prose">
-      <p>The first Griotte Ciné Festival takes place in August 2027. Films will be streamed online for five days, available across Canada, followed by a public evening that brings together audiences, artists and filmmakers.</p>
+      <p>The first Griotte Ciné Festival takes place in summer 2027. Films will be streamed online for five days, available across Canada, followed by a public evening that brings together audiences, artists and filmmakers.</p>
       <p>Audiences will vote for their favourite film and meet the filmmakers.</p>
       <div class="cats" role="list">
         <div class="cat" role="listitem"><h3>Feature films</h3><p>Fiction</p></div>
@@ -398,7 +398,7 @@ lb.addEventListener('click',function(e){if(e.target===lb)lb.hidden=true});docume
 </script>
 <script>
 (function(){
-var d=document.getElementById('jours');if(d){var t=new Date(2027,7,1),n=new Date();var j=Math.max(0,Math.ceil((t-n)/86400000));d.setAttribute('data-count',j);d.textContent=j;}
+var d=document.getElementById('jours');if(d){var t=new Date(2027,5,21),n=new Date();var j=Math.max(0,Math.ceil((t-n)/86400000));d.setAttribute('data-count',j);d.textContent=j;}
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var nums=[].slice.call(document.querySelectorAll('[data-count]'));
 function countUp(el){var end=+el.getAttribute('data-count'),st=null;function f(ts){if(!st)st=ts;var p=Math.min(1,(ts-st)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
