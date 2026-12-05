@@ -191,6 +191,15 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
 .lang{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:700;color:var(--cream)!important}
 .video{margin-top:28px;position:relative;aspect-ratio:16/9;max-width:100%;border-radius:22px;overflow:hidden;background:#141012}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sp-intro{color:#6b5d57;max-width:60ch;margin-top:12px}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:30px}
+.sp{background:#fffaf1;border:1px solid #e3d6c2;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.sp .yr{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#7A1F2B}
+.sp .logo{background:#fff;border-radius:14px;padding:18px;display:flex;align-items:center;justify-content:center;min-height:120px}
+.sp .logo img{max-width:100%;height:auto;max-height:96px}
+.sp p{margin:0;color:#4a3d39}
+.sp.next{border-style:dashed;justify-content:center}
+.sp.next .btn{align-self:flex-start}
 </style>
 </head>
 <body>
@@ -203,6 +212,7 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
       <li><a href="#mouvement">Le Mouvement</a></li>
       <li><a href="#festival">Le festival</a></li>
       <li><a href="#rejoindre">Nous rejoindre</a></li>
+      <li><a href="#partenaires">Partenaires</a></li>
       <li><a href="#blog">Blog</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a class="don" href="#contact" data-choix="Faire un don">Faire un don</a></li>
@@ -311,6 +321,18 @@ nav ul a.don{background:var(--cherry);color:var(--cream);padding:7px 16px;border
       <div class="jc"><h3>Devenir partenaire</h3><p>Prêtez une salle, offrez un repas, soutenez un prix. Votre nom sera associé au festival.</p><a class="btn btn-cherry" href="#contact" data-choix="Devenir partenaire">Nous écrire</a></div>
       <div class="jc"><h3>Être bénévole</h3><p>Accueil, réseaux sociaux, photos, organisation de la soirée : il y a une place pour chacun.</p><a class="btn btn-cherry" href="#contact" data-choix="Devenir bénévole">Je m'inscris</a></div>
       <div class="jc"><h3>Faire un don</h3><p>Chaque don aide à faire connaître les artistes noirs francophones et à garder le festival accessible.</p><a class="btn btn-cherry" href="#contact" data-choix="Faire un don">Je veux donner</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="partenaires" class="light">
+  <div class="wrap">
+    <p class="eyebrow">Partenaires</p>
+    <h2 class="big">Ils nous ont soutenus</h2>
+    <p class="sp-intro">Dès la première de <em>Sans Jugement</em> à Toronto, en mai 2025, des partenaires ont cru au Mouvement. Merci à eux de faire rayonner les artistes noirs francophones avec nous.</p>
+    <div class="sp-grid">
+      <div class="sp"><span class="yr">2025 · Première de <em>Sans Jugement</em></span><div class="logo"><img src="photos/logo-aefo-unite64.png" alt="Logo de l'AEFO, Association des enseignantes et des enseignants franco-ontariens, Unité 64 – Centre-Sud catholique" width="875" height="207" loading="lazy"></div><p><strong>AEFO, Unité 64 – Centre-Sud catholique</strong><br>Association des enseignantes et des enseignants franco-ontariens</p></div>
+      <div class="sp next"><span class="yr">2027 · Festival Griotte Ciné</span><p>Associez votre nom à la première édition du festival et aux talents noirs francophones.</p><a class="btn btn-cherry" href="#contact" data-choix="Devenir partenaire">Devenir partenaire</a></div>
     </div>
   </div>
 </section>
